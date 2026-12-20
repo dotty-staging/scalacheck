@@ -112,7 +112,7 @@ object ShrinkSpecification extends Properties("Shrink") {
     }
   }
 
-  def evenLength(value: List[_]) = value.length % 2 == 0
+  def evenLength(value: List[?]) = value.length % 2 == 0
   def shrinkEvenLength[A]: Shrink[List[A]] =
     Shrink.shrinkContainer[List,A].suchThat(evenLength(_))
 

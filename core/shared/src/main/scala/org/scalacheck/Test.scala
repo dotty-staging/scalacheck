@@ -342,7 +342,7 @@ object Test {
       val help = "Disable legacy shrinking using Shrink instances"
     }
 
-    val opts = Set[Opt[_]](
+    val opts = Set[Opt[?]](
       OptMinSuccess, OptMaxDiscardRatio, OptMinSize,
       OptMaxSize, OptWorkers, OptVerbosity,
       OptPropFilter, OptInitialSeed, OptDisableLegacyShrinking
